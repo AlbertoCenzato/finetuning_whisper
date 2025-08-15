@@ -1,0 +1,31 @@
+{
+	"name": "finetuning-wisper",
+	"dockerFile": "Dockerfile",
+	"features": {
+		"ghcr.io/devcontainers/features/git:1.3.4": {}
+	},
+	"mounts": [
+		"source=uv-cache,target=/root/.cache/uv,type=volume"
+	],
+	"runArgs": [
+		"--gpus",
+		"1",
+		"--ulimit",
+		"memlock=-1",
+		"--shm-size=4g"
+	],
+	"forwardPorts": [
+		6006
+	],
+	"customizations": {
+		"vscode": {
+			"settings": {},
+			"extensions": [
+				"jmfirth.vsc-space-block-jumper",
+				"ms-python.python",
+				"ms-toolsai.jupyter",
+				"github.copilot"
+			]
+		}
+	}
+}

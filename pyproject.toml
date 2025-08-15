@@ -1,0 +1,25 @@
+[project]
+version = "0.1.0"
+name = "finetuning-whisper"
+description = "Finetuning Whisper project"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "" }]
+maintainers = [{ name = "" }]
+classifiers = ["Programming Language :: Python :: 3.10"]
+dependencies = [
+	"accelerate>=1.10.0",
+	"datasets[audio]>=4.0.0",
+	"evaluate>=0.4.5",
+	"gradio>=5.42.0",
+	"jiwer>=4.0.0",
+	"tensorboard>=2.20.0",
+	"transformers>=4.55.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29.5",
+    "pre-commit>=4.3.0",
+    "ruff>=0.12.8",
+]
